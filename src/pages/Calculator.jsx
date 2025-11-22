@@ -1,4 +1,4 @@
-import React, {Component} from 'react'
+ import React, {Component} from 'react'
 import KeyPad from '../component/KeyPad'
 import Display from '../component/Display'
 class Calculator extends Component {
